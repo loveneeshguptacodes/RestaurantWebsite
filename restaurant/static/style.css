@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background-color: #fffaf2;
+  color: #333;
+  text-align: center;
+}
+nav a {
+  margin: 10px;
+  color: darkorange;
+  text-decoration: none;
+}
+.categories a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 15px;
+  border: 2px solid darkorange;
+  border-radius: 5px;
+  color: darkorange;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.categories a:hover {
+  background-color: darkorange;
+  color: white;
+}
+input[type="text"], select {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+button {
+  background-color: darkorange;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+button:hover {
+  background-color: #e67e22;
+}
